@@ -1,19 +1,11 @@
 {
-  "RPG": [
-    "Singleplayer",
-    "Indie",
-    "Cyberpunk",
-    "Open World",
-    "Nudity",
-    "Story Rich"
-  ],
   "Adventure": [
     "Singleplayer",
     "Indie",
+    "Open World",
+    "Story Rich",
     "FPS",
-    "Sci-fi",
-    "Action",
-    "Cyberpunk"
+    "First-Person"
   ],
   "Action": [
     "Singleplayer",
@@ -23,13 +15,13 @@
     "Cyberpunk",
     "Open World"
   ],
-  "Strategy": [
-    "Indie",
+  "RPG": [
     "Singleplayer",
-    "FPS",
-    "Shooter",
-    "Multiplayer",
-    "Competitive"
+    "Indie",
+    "Cyberpunk",
+    "Open World",
+    "Nudity",
+    "Story Rich"
   ],
   "Simulation": [
     "Singleplayer",
@@ -47,13 +39,21 @@
     "Dark",
     "Adventure"
   ],
-  "Racing": [
+  "Strategy": [
+    "Indie",
+    "Singleplayer",
+    "FPS",
+    "Shooter",
+    "Multiplayer",
+    "Competitive"
+  ],
+  "Sports": [
     "Singleplayer",
     "Indie",
     "Multiplayer",
-    "Adventure",
-    "Action",
-    "PvP"
+    "PvP",
+    "Controller",
+    "Football (Soccer)"
   ],
   "Platformer": [
     "Indie",
@@ -63,13 +63,13 @@
     "Third Person",
     "Story Rich"
   ],
-  "Sports": [
+  "Racing": [
     "Singleplayer",
     "Indie",
     "Multiplayer",
-    "PvP",
-    "Controller",
-    "Football (Soccer)"
+    "Adventure",
+    "Action",
+    "PvP"
   ],
   "Fighting": [
     "Singleplayer",
@@ -95,14 +95,6 @@
     "Gore",
     "First-Person"
   ],
-  "Visual Novel": [
-    "Singleplayer",
-    "Indie",
-    "Story Rich",
-    "RPG",
-    "Colorful",
-    "Lore-Rich"
-  ],
   "Sandbox": [
     "Singleplayer",
     "Indie",
@@ -110,6 +102,14 @@
     "Multiplayer",
     "Adventure",
     "Action"
+  ],
+  "Visual Novel": [
+    "Singleplayer",
+    "Indie",
+    "Story Rich",
+    "2D",
+    "Lore-Rich",
+    "Free to Play"
   ],
   "Survival": [
     "Indie",
@@ -124,12 +124,12 @@
     "Singleplayer",
     "Atmospheric"
   ],
-  "Indie": [
+  "Point & Click": [
+    "Indie",
     "Singleplayer",
     "Atmospheric"
   ],
-  "Point & Click": [
-    "Indie",
+  "Indie": [
     "Singleplayer",
     "Atmospheric"
   ],
@@ -164,10 +164,18 @@
   "Soulslike": [
     "Singleplayer",
     "Indie",
-    "Cyberpunk",
-    "Open World",
-    "Nudity",
-    "RPG"
+    "Story Rich",
+    "FPS",
+    "First-Person",
+    "Action"
+  ],
+  "Bullet Hell": [
+    "Indie",
+    "Singleplayer",
+    "Third-Person Shooter",
+    "Action Roguelike",
+    "Multiplayer",
+    "Co-op"
   ],
   "Immersive Sim": [
     "Singleplayer",
@@ -180,18 +188,10 @@
   "Walking Simulator": [
     "Singleplayer",
     "Indie",
-    "Horror",
-    "Action",
-    "Atmospheric",
-    "Violent"
-  ],
-  "Bullet Hell": [
-    "Indie",
-    "Singleplayer",
-    "Third-Person Shooter",
-    "Action Roguelike",
-    "Multiplayer",
-    "Co-op"
+    "Open World",
+    "Stealth",
+    "Realistic",
+    "Hunting"
   ],
   "Colony Sim": [
     "Singleplayer",
@@ -217,14 +217,6 @@
     "MMORPG",
     "Artificial Intelligence"
   ],
-  "Hack and Slash": [
-    "Singleplayer",
-    "Indie",
-    "Action RPG",
-    "Action",
-    "RPG",
-    "Third Person"
-  ],
   "Turn-Based Strategy": [
     "Singleplayer",
     "Indie",
@@ -241,21 +233,13 @@
     "War",
     "RTS"
   ],
-  "Tactical RPG": [
+  "Hack and Slash": [
     "Singleplayer",
     "Indie",
-    "Sci-fi",
-    "Strategy",
-    "Tactical",
-    "Character Customization"
-  ],
-  "Action RPG": [
-    "Singleplayer",
-    "Indie",
-    "RPG",
-    "Sci-fi",
+    "Action RPG",
     "Action",
-    "Character Customization"
+    "RPG",
+    "Third Person"
   ],
   "Turn-Based RPG": [
     "Indie",
@@ -265,7 +249,15 @@
     "Team-Based",
     "First-Person"
   ],
-  "CRPG": [
+  "Action RPG": [
+    "Singleplayer",
+    "Indie",
+    "RPG",
+    "Sci-fi",
+    "Action",
+    "Character Customization"
+  ],
+  "Tactical RPG": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
@@ -280,29 +272,42 @@
     "Singleplayer",
     "Atmospheric"
   ],
-  "Top-Down Shooter": [
-    "Singleplayer",
-    "Indie",
-    "Top-Down",
-    "Multiplayer",
-    "RPG",
-    "Pixel Graphics"
-  ],
-  "Twin Stick Shooter": [
+  "CRPG": [
     "Indie",
     "Singleplayer",
-    "Roguelite",
-    "Action",
-    "2D",
-    "Multiplayer"
+    "Atmospheric"
   ],
   "Third-Person Shooter": [
     "Singleplayer",
     "Indie",
     "Free to Play",
     "Action",
-    "Shooter",
+    "Third Person",
     "Online Co-Op"
+  ],
+  "Twin Stick Shooter": [
+    "Indie",
+    "Singleplayer",
+    "Multiplayer",
+    "Action",
+    "Fighting",
+    "Local Multiplayer"
+  ],
+  "Top-Down Shooter": [
+    "Singleplayer",
+    "Indie",
+    "Top-Down",
+    "Multiplayer",
+    "Strategy",
+    "Tower Defense"
+  ],
+  "Boomer Shooter": [
+    "Singleplayer",
+    "Indie",
+    "Action",
+    "FPS",
+    "First-Person",
+    "Shooter"
   ],
   "Battle Royale": [
     "Singleplayer",
@@ -312,21 +317,13 @@
     "Shooter",
     "PvP"
   ],
-  "Boomer Shooter": [
-    "Singleplayer",
-    "Indie",
-    "Action",
-    "FPS",
-    "Retro",
-    "First-Person"
-  ],
   "Survival Horror": [
     "Singleplayer",
     "Indie",
-    "Multiplayer",
+    "Horror",
     "Gore",
-    "Online Co-Op",
-    "Co-op"
+    "Violent",
+    "Third Person"
   ],
   "Open World Survival Craft": [
     "Indie",
@@ -354,6 +351,14 @@
     "Singleplayer",
     "Atmospheric"
   ],
+  "Farming Sim": [
+    "Singleplayer",
+    "Indie",
+    "Relaxing",
+    "Life Sim",
+    "Simulation",
+    "Sandbox"
+  ],
   "Management": [
     "Singleplayer",
     "Indie",
@@ -361,14 +366,6 @@
     "LGBTQ+",
     "Immersive Sim",
     "Crafting"
-  ],
-  "Farming Sim": [
-    "Singleplayer",
-    "Indie",
-    "Relaxing",
-    "Life Sim",
-    "Character Customization",
-    "Exploration"
   ],
   "Tycoon": [
     "Singleplayer",
@@ -378,14 +375,6 @@
     "Lovecraftian",
     "Exploration"
   ],
-  "3D Platformer": [
-    "Singleplayer",
-    "Indie",
-    "2D Platformer",
-    "Platformer",
-    "RPG",
-    "2D"
-  ],
   "Precision Platformer": [
     "Indie",
     "Singleplayer",
@@ -394,12 +383,7 @@
     "Team-Based",
     "First-Person"
   ],
-  "Dungeon Crawler": [
-    "Indie",
-    "Singleplayer",
-    "Atmospheric"
-  ],
-  "Card Game": [
+  "3D Platformer": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
@@ -409,28 +393,47 @@
     "Singleplayer",
     "Atmospheric"
   ],
-  "Grand Strategy": [
+  "Card Game": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
   ],
-  "4X": [
+  "Dungeon Crawler": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
+  ],
+  "Grand Strategy": [
+    "Singleplayer",
+    "Indie",
+    "Strategy",
+    "Simulation",
+    "Management",
+    "Sandbox"
   ],
   "Auto Battler": [
     "Indie",
     "Singleplayer",
-    "Atmospheric"
+    "3D",
+    "Hardware",
+    "Character Customization",
+    "Simulation"
   ],
-  "Interactive Fiction": [
+  "4X": [
     "Singleplayer",
     "Indie",
-    "Choices Matter",
-    "Atmospheric",
-    "Story Rich",
-    "RPG"
+    "Strategy",
+    "Grand Strategy",
+    "Simulation",
+    "Management"
+  ],
+  "Interactive Fiction": [
+    "Indie",
+    "Singleplayer",
+    "Hand-drawn",
+    "Visual Novel",
+    "Point & Click",
+    "Choices Matter"
   ],
   "Social Deduction": [
     "Singleplayer",
@@ -443,10 +446,10 @@
   "Text-Based": [
     "Singleplayer",
     "Indie",
+    "LGBTQ+",
     "Visual Novel",
-    "Adventure",
-    "Romance",
-    "Dating Sim"
+    "Otome",
+    "Romance"
   ],
   "Deckbuilder": [
     "Indie",
@@ -502,43 +505,26 @@
     "Singleplayer",
     "Indie",
     "Strategy",
-    "Sci-fi",
     "Sandbox",
-    "Simulation"
+    "Management",
+    "Moddable"
   ],
   "Resource Management": [
-    "Singleplayer",
     "Indie",
-    "Job Simulator",
-    "Simulation",
-    "Casual",
-    "Crafting"
-  ],
-  "Choices Matter": [
     "Singleplayer",
-    "Indie",
-    "Action",
-    "Combat",
-    "Third Person",
-    "RPG"
+    "Atmospheric"
   ],
   "Character Customization": [
-    "Singleplayer",
     "Indie",
-    "Open World",
-    "RPG",
-    "Exploration",
-    "Action"
+    "Singleplayer",
+    "Atmospheric"
   ],
   "Level Editor": [
-    "Singleplayer",
     "Indie",
-    "Shooter",
-    "Action",
-    "FPS",
-    "Multiplayer"
+    "Singleplayer",
+    "Atmospheric"
   ],
-  "Incremental": [
+  "Choices Matter": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
@@ -548,23 +534,23 @@
     "Singleplayer",
     "Atmospheric"
   ],
-  "Idle": [
+  "Incremental": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
+  ],
+  "Idle": [
+    "Singleplayer",
+    "Indie",
+    "Casual",
+    "Idler",
+    "Incremental",
+    "Co-op"
   ],
   "Building": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
-  ],
-  "Destruction": [
-    "Singleplayer",
-    "Indie",
-    "Action",
-    "Dark",
-    "Demons",
-    "Gore"
   ],
   "Trading": [
     "Singleplayer",
@@ -573,6 +559,14 @@
     "Action",
     "Historical",
     "Alternate History"
+  ],
+  "Destruction": [
+    "Singleplayer",
+    "Indie",
+    "Action",
+    "Dark",
+    "Demons",
+    "Gore"
   ],
   "Investigation": [
     "Indie",
@@ -590,18 +584,10 @@
   "Hidden Object": [
     "Indie",
     "Singleplayer",
-    "Co-op",
+    "Online Co-Op",
+    "Simulation",
     "Voxel",
-    "Multiplayer",
-    "Incremental"
-  ],
-  "Dark Fantasy": [
-    "Singleplayer",
-    "Indie",
-    "RPG",
-    "Story Rich",
-    "Combat",
-    "Character Customization"
+    "Multiplayer"
   ],
   "Sci-fi": [
     "Singleplayer",
@@ -610,6 +596,14 @@
     "Action",
     "Adventure",
     "Cyberpunk"
+  ],
+  "Dark Fantasy": [
+    "Singleplayer",
+    "Indie",
+    "RPG",
+    "Story Rich",
+    "Combat",
+    "Character Customization"
   ],
   "Dark": [
     "Indie",
@@ -636,66 +630,72 @@
     "Exploration"
   ],
   "Steampunk": [
-    "Singleplayer",
-    "Indie",
-    "Open World",
-    "Artificial Intelligence",
-    "Adventure",
-    "Exploration"
-  ],
-  "Fantasy": [
-    "Singleplayer",
-    "Indie",
-    "Open World",
-    "Artificial Intelligence",
-    "Adventure",
-    "Exploration"
-  ],
-  "Medieval": [
-    "Singleplayer",
-    "Indie",
-    "Open World",
-    "Action",
-    "Adventure",
-    "Combat"
-  ],
-  "Historical": [
-    "Singleplayer",
-    "Indie",
-    "Simulation",
-    "Life Sim",
-    "Management",
-    "Crafting"
-  ],
-  "Space": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
   ],
-  "Mystery": [
+  "Medieval": [
+    "Indie",
+    "Singleplayer",
+    "Atmospheric"
+  ],
+  "Fantasy": [
+    "Indie",
+    "Singleplayer",
+    "Atmospheric"
+  ],
+  "Historical": [
     "Indie",
     "Singleplayer",
     "Atmospheric"
   ],
   "Detective": [
-    "Indie",
     "Singleplayer",
-    "Atmospheric"
+    "Indie",
+    "Horror",
+    "Online Co-Op",
+    "Multiplayer",
+    "Psychological Horror"
+  ],
+  "Space": [
+    "Singleplayer",
+    "Indie",
+    "Third-Person Shooter",
+    "Action",
+    "Third Person",
+    "Co-op"
+  ],
+  "Mystery": [
+    "Singleplayer",
+    "Indie",
+    "Rhythm",
+    "Music",
+    "Action",
+    "Anime"
   ],
   "Pirates": [
-    "Indie",
     "Singleplayer",
-    "Atmospheric"
+    "Indie",
+    "Free to Play",
+    "Artificial Intelligence",
+    "Open World",
+    "Adventure"
+  ],
+  "Murder Mystery": [
+    "Singleplayer",
+    "Indie",
+    "Adventure",
+    "Mystery",
+    "Colorful",
+    "JRPG"
   ],
   "Zombies": [
     "Indie",
     "Singleplayer",
-    "Atmospheric"
-  ],
-  "Murder Mystery": [
-    "Indie",
-    "Singleplayer",
-    "Atmospheric"
+    "Multiplayer",
+    "First-Person",
+    "Action",
+    "Team-Based"
   ],
   "Anime": [
     "Indie",
@@ -705,6 +705,14 @@
     "Multiplayer",
     "Massively Multiplayer"
   ],
+  "Retro": [
+    "Singleplayer",
+    "Indie",
+    "Action",
+    "FPS",
+    "Boomer Shooter",
+    "First-Person"
+  ],
   "Pixel Art": [
     "Singleplayer",
     "Indie",
@@ -713,13 +721,13 @@
     "Story Rich",
     "Turn-Based Combat"
   ],
-  "Retro": [
+  "Cute": [
     "Singleplayer",
     "Indie",
-    "Action",
-    "FPS",
-    "Boomer Shooter",
-    "First-Person"
+    "Open World",
+    "Creature Collector",
+    "Multiplayer",
+    "Artificial Intelligence"
   ],
   "Minimalist": [
     "Singleplayer",
@@ -730,20 +738,12 @@
     "Action RPG"
   ],
   "Wholesome": [
-    "Indie",
     "Singleplayer",
+    "Indie",
+    "Relaxing",
     "Casual",
-    "Atmospheric",
     "Cozy",
-    "Family Friendly"
-  ],
-  "Cute": [
-    "Singleplayer",
-    "Indie",
-    "Open World",
-    "Creature Collector",
-    "Artificial Intelligence",
-    "Multiplayer"
+    "Colorful"
   ],
   "Creature Collector": [
     "Singleplayer",
@@ -764,34 +764,22 @@
   "Military": [
     "Indie",
     "Singleplayer",
-    "Multiplayer",
-    "Shooter",
-    "First-Person",
-    "PvP"
+    "Atmospheric"
   ],
   "Dinosaurs": [
-    "Singleplayer",
     "Indie",
-    "Strategy",
-    "Card Game",
-    "Free to Play",
-    "Trading Card Game"
-  ],
-  "Western": [
     "Singleplayer",
-    "Indie",
-    "FPS",
-    "Shooter",
-    "Multiplayer",
-    "Competitive"
+    "Atmospheric"
   ],
   "Underwater": [
-    "Singleplayer",
     "Indie",
-    "Hunting",
-    "Open World",
-    "Multiplayer",
-    "Co-op"
+    "Singleplayer",
+    "Atmospheric"
+  ],
+  "Western": [
+    "Indie",
+    "Singleplayer",
+    "Atmospheric"
   ],
   "Robots": [
     "Indie",
@@ -808,22 +796,35 @@
   ],
   "Singleplayer": [
     "Indie",
-    "Atmospheric"
+    "Story Rich",
+    "FPS",
+    "First-Person",
+    "Action",
+    "Violent"
   ],
   "Multiplayer": [
     "Indie",
     "Singleplayer",
-    "Atmospheric"
+    "FPS",
+    "Shooter",
+    "Competitive",
+    "Action"
   ],
   "Online Co-Op": [
-    "Indie",
     "Singleplayer",
-    "Atmospheric"
+    "Indie",
+    "Sports",
+    "Multiplayer",
+    "Local Co-Op",
+    "Simulation"
   ],
   "Co-op": [
-    "Indie",
     "Singleplayer",
-    "Atmospheric"
+    "Indie",
+    "FPS",
+    "Shooter",
+    "Multiplayer",
+    "Competitive"
   ],
   "Local Co-Op": [
     "Singleplayer",
@@ -833,14 +834,6 @@
     "Online Co-Op",
     "Simulation"
   ],
-  "PvP": [
-    "Indie",
-    "Singleplayer",
-    "FPS",
-    "Shooter",
-    "Multiplayer",
-    "Competitive"
-  ],
   "Split Screen": [
     "Singleplayer",
     "Indie",
@@ -849,13 +842,13 @@
     "Online Co-Op",
     "Local Multiplayer"
   ],
-  "Story Rich": [
-    "Singleplayer",
+  "PvP": [
     "Indie",
-    "Turn-Based Strategy",
-    "Strategy",
-    "Tactical",
-    "Turn-Based Tactics"
+    "Singleplayer",
+    "FPS",
+    "Shooter",
+    "Multiplayer",
+    "Competitive"
   ],
   "Atmospheric": [
     "Singleplayer",
@@ -864,6 +857,14 @@
     "Story Rich",
     "FPS",
     "First-Person"
+  ],
+  "Story Rich": [
+    "Singleplayer",
+    "Indie",
+    "Turn-Based Strategy",
+    "Strategy",
+    "Tactical",
+    "Turn-Based Tactics"
   ],
   "Cinematic": [
     "Singleplayer",
@@ -887,36 +888,24 @@
     "Atmospheric"
   ],
   "Linear": [
-    "Singleplayer",
     "Indie",
-    "Action",
-    "Gore",
-    "Adventure",
-    "FPS"
-  ],
-  "VR": [
     "Singleplayer",
-    "Indie",
-    "Realistic",
-    "Multiplayer",
-    "First-Person",
-    "Co-op"
-  ],
-  "2D": [
-    "Singleplayer",
-    "Indie",
-    "Story Rich",
-    "MMORPG",
-    "2D Platformer",
-    "Free to Play"
+    "Atmospheric"
   ],
   "3D": [
     "Indie",
     "Singleplayer",
-    "Free to Play",
-    "PvP",
-    "Sexual Content",
-    "Action"
+    "Atmospheric"
+  ],
+  "VR": [
+    "Indie",
+    "Singleplayer",
+    "Atmospheric"
+  ],
+  "2D": [
+    "Indie",
+    "Singleplayer",
+    "Atmospheric"
   ],
   "Isometric": [
     "Singleplayer",
@@ -935,8 +924,11 @@
     "Open World"
   ],
   "Third Person": [
-    "Indie",
     "Singleplayer",
-    "Atmospheric"
+    "Indie",
+    "Free to Play",
+    "Third-Person Shooter",
+    "Action",
+    "Online Co-Op"
   ]
 }
