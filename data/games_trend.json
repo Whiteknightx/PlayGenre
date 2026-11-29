@@ -1,10 +1,10 @@
 [
   {
-    "app_id": 3393110,
-    "name": "AION 2",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/header.jpg",
+    "app_id": 1086940,
+    "name": "Baldur's Gate 3",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/header.jpg",
     "trend_score": 98,
-    "growth_pct": 539,
+    "growth_pct": 138,
     "sentiment_positive": 89,
     "tags": [
       "Adventure",
@@ -13,32 +13,25 @@
     ]
   },
   {
-    "app_id": 1551980,
-    "name": "Clive Barker's Hellraiser: Revival",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551980/header.jpg",
+    "app_id": 2909400,
+    "name": "FINAL FANTASY VII REBIRTH",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/header.jpg",
     "trend_score": 98,
-    "growth_pct": 176,
-    "sentiment_positive": 95,
+    "growth_pct": 86,
+    "sentiment_positive": 80,
     "tags": [
-      "Gore",
-      "Sexual Content",
-      "Nudity",
-      "Horror",
-      "Action",
-      "Atmospheric",
-      "First-Person",
-      "Violent",
-      "Dark",
-      "Psychological Horror"
+      "RPG",
+      "Indie",
+      "Singleplayer"
     ]
   },
   {
-    "app_id": 381210,
-    "name": "Dead by Daylight",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg",
+    "app_id": 2272360,
+    "name": "Warhammer 40,000: Dawn of War IV",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2272360/header.jpg",
     "trend_score": 98,
-    "growth_pct": 260,
-    "sentiment_positive": 94,
+    "growth_pct": 272,
+    "sentiment_positive": 82,
     "tags": [
       "Strategy",
       "Indie",
@@ -46,66 +39,79 @@
     ]
   },
   {
-    "app_id": 1465360,
-    "name": "SnowRunner",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1465360/header.jpg",
+    "app_id": 1401590,
+    "name": "Disney Dreamlight Valley",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1401590/header.jpg",
     "trend_score": 98,
-    "growth_pct": 380,
-    "sentiment_positive": 80,
+    "growth_pct": 402,
+    "sentiment_positive": 81,
     "tags": [
-      "Racing",
+      "Simulation",
       "Indie",
       "Singleplayer"
     ]
   },
   {
-    "app_id": 4069520,
-    "name": "Super Battle Golf",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4069520/header.jpg",
+    "app_id": 3224600,
+    "name": "Am I Nima",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/header.jpg",
     "trend_score": 98,
-    "growth_pct": 553,
-    "sentiment_positive": 78,
+    "growth_pct": 50,
+    "sentiment_positive": 86,
     "tags": [
-      "Racing",
+      "Puzzle",
       "Indie",
       "Singleplayer"
     ]
   },
   {
-    "app_id": 1659420,
-    "name": "UNCHARTED\u2122: Legacy of Thieves Collection",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1659420/header.jpg",
+    "app_id": 3224770,
+    "name": "Umamusume: Pretty Derby",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224770/header.jpg",
     "trend_score": 98,
-    "growth_pct": 367,
-    "sentiment_positive": 82,
-    "tags": [
-      "Platformer",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 2138710,
-    "name": "Sifu",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138710/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 534,
+    "growth_pct": 239,
     "sentiment_positive": 93,
     "tags": [
-      "Fighting",
+      "Sports",
       "Indie",
       "Singleplayer"
     ]
   },
   {
-    "app_id": 2075800,
-    "name": "STAR WARS Zero Company\u2122",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2075800/header.jpg",
+    "app_id": 1989270,
+    "name": "Slay the Princess \u2014 The Pristine Cut",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1989270/header.jpg",
     "trend_score": 98,
-    "growth_pct": 536,
-    "sentiment_positive": 92,
+    "growth_pct": 368,
+    "sentiment_positive": 81,
     "tags": [
-      "Shooter",
+      "Visual Novel",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 294100,
+    "name": "RimWorld",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/294100/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 406,
+    "sentiment_positive": 91,
+    "tags": [
+      "Sandbox",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 2807960,
+    "name": "Battlefield\u2122 6",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 483,
+    "sentiment_positive": 89,
+    "tags": [
+      "Sandbox",
       "Indie",
       "Singleplayer"
     ]
@@ -115,34 +121,8 @@
     "name": "Fallout 4",
     "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg",
     "trend_score": 98,
-    "growth_pct": 319,
-    "sentiment_positive": 96,
-    "tags": [
-      "Survival",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 2531310,
-    "name": "The Last of Us\u2122 Part II Remastered",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2531310/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 230,
-    "sentiment_positive": 87,
-    "tags": [
-      "Survival",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 108600,
-    "name": "Project Zomboid",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 144,
-    "sentiment_positive": 96,
+    "growth_pct": 318,
+    "sentiment_positive": 93,
     "tags": [
       "Sandbox",
       "Indie",
@@ -150,184 +130,216 @@
     ]
   },
   {
-    "app_id": 3280350,
-    "name": "DEATH STRANDING 2: ON THE BEACH",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3280350/header.jpg",
+    "app_id": 2215430,
+    "name": "Ghost of Tsushima DIRECTOR'S CUT",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg",
     "trend_score": 98,
-    "growth_pct": 155,
-    "sentiment_positive": 83,
-    "tags": [
-      "Open World",
-      "Exploration",
-      "Sci-fi",
-      "Walking Simulator",
-      "Atmospheric",
-      "Action",
-      "Third-Person Shooter",
-      "Post-apocalyptic",
-      "Third Person",
-      "Action-Adventure"
-    ]
-  },
-  {
-    "app_id": 5175830,
-    "name": "Naughty Shelf Pack",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5175830/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 445,
-    "sentiment_positive": 88,
-    "tags": [
-      "Immersive Sim",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 268910,
-    "name": "Cuphead",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 534,
-    "sentiment_positive": 90,
-    "tags": [
-      "Bullet Hell",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 2781620,
-    "name": "Risk of Rain 2: Alloyed Collective",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2781620/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 324,
-    "sentiment_positive": 96,
-    "tags": [
-      "Bullet Hell",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 2567870,
-    "name": "Chained Together",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2567870/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 481,
-    "sentiment_positive": 82,
-    "tags": [
-      "Colony Sim",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 4066520,
-    "name": "Trust Your Gut",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4066520/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 20,
-    "sentiment_positive": 81,
-    "tags": [
-      "Colony Sim",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 2661300,
-    "name": "Grounded 2",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2661300/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 73,
-    "sentiment_positive": 83,
-    "tags": [
-      "Tower Defense",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 4576490,
-    "name": "Casualties: Unknown",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 523,
+    "growth_pct": 554,
     "sentiment_positive": 92,
     "tags": [
+      "Soulslike",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 2062430,
+    "name": "BALL x PIT",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2062430/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 423,
+    "sentiment_positive": 78,
+    "tags": [
+      "Bullet Hell",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 3393110,
+    "name": "AION 2",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3393110/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 117,
+    "sentiment_positive": 89,
+    "tags": [
+      "Free to Play",
+      "MMORPG",
+      "Artificial Intelligence",
+      "Sexual Content",
+      "Character Customization",
+      "Massively Multiplayer",
+      "Open World",
+      "Adventure",
+      "RPG",
+      "PvP"
+    ]
+  },
+  {
+    "app_id": 2414270,
+    "name": "Sunderfolk",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2414270/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 125,
+    "sentiment_positive": 85,
+    "tags": [
+      "City Builder",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 2399830,
+    "name": "ARK: Survival Ascended",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 518,
+    "sentiment_positive": 89,
+    "tags": [
       "Tower Defense",
       "Indie",
       "Singleplayer"
     ]
   },
   {
-    "app_id": 1912410,
-    "name": "Minecraft Dungeons II",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1912410/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 443,
-    "sentiment_positive": 84,
-    "tags": [
-      "Top-Down Shooter",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 2321470,
-    "name": "Deep Rock Galactic: Survivor",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2321470/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 199,
-    "sentiment_positive": 79,
-    "tags": [
-      "Top-Down Shooter",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 4171850,
-    "name": "Trees Hate You",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4171850/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 473,
-    "sentiment_positive": 89,
-    "tags": [
-      "Top-Down Shooter",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 394510,
-    "name": "HELLDIVERS\u2122 Dive Harder Edition",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/394510/header.jpg",
+    "app_id": 2322010,
+    "name": "God of War Ragnar\u00f6k",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg",
     "trend_score": 98,
     "growth_pct": 416,
-    "sentiment_positive": 80,
+    "sentiment_positive": 89,
     "tags": [
-      "Online Co-Op",
-      "Co-op",
-      "Top-Down Shooter",
-      "Twin Stick Shooter",
-      "Local Co-Op",
-      "Action",
-      "Multiplayer",
-      "Sci-fi",
-      "4 Player Local",
-      "Top-Down"
+      "Hack and Slash",
+      "Indie",
+      "Singleplayer"
     ]
   },
   {
-    "app_id": 4888270,
-    "name": "Season 5 Battlefield Pro - Battlefield\u2122 6 and REDSEC",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4888270/header.jpg",
+    "app_id": 813780,
+    "name": "Age of Empires II: Definitive Edition",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/813780/header.jpg",
     "trend_score": 98,
-    "growth_pct": 428,
-    "sentiment_positive": 91,
+    "growth_pct": 581,
+    "sentiment_positive": 84,
     "tags": [
-      "Battle Royale",
+      "Real-Time Strategy",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 1361210,
+    "name": "Warhammer 40,000: Darktide",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 83,
+    "sentiment_positive": 88,
+    "tags": [
+      "Action RPG",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 4408320,
+    "name": "BATTLE BEARS GOLD",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4408320/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 335,
+    "sentiment_positive": 94,
+    "tags": [
+      "Twin Stick Shooter",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 2105620,
+    "name": "Sektori",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2105620/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 129,
+    "sentiment_positive": 95,
+    "tags": [
+      "Twin Stick Shooter",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 1551980,
+    "name": "Clive Barker's Hellraiser: Revival",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551980/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 349,
+    "sentiment_positive": 79,
+    "tags": [
+      "Survival Horror",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 3932890,
+    "name": "Escape from Tarkov",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3932890/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 533,
+    "sentiment_positive": 95,
+    "tags": [
+      "Survival Horror",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 3224600,
+    "name": "Am I Nima",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 275,
+    "sentiment_positive": 86,
+    "tags": [
+      "Survival Horror",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 3722330,
+    "name": "Shift At Midnight",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3722330/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 332,
+    "sentiment_positive": 85,
+    "tags": [
+      "Survival Horror",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 1304930,
+    "name": "The Outlast Trials",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 135,
+    "sentiment_positive": 82,
+    "tags": [
+      "Survival Horror",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 1151340,
+    "name": "Fallout 76",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151340/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 249,
+    "sentiment_positive": 92,
+    "tags": [
+      "Psychological Horror",
       "Indie",
       "Singleplayer"
     ]
@@ -337,82 +349,49 @@
     "name": "Stardew Valley",
     "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg",
     "trend_score": 98,
-    "growth_pct": 321,
-    "sentiment_positive": 89,
+    "growth_pct": 480,
+    "sentiment_positive": 90,
     "tags": [
-      "Farming Sim",
-      "Pixel Graphics",
-      "Multiplayer",
       "Life Sim",
-      "Relaxing",
-      "RPG",
-      "Simulation",
-      "Agriculture",
-      "Sandbox",
-      "Crafting"
-    ]
-  },
-  {
-    "app_id": 1158310,
-    "name": "Crusader Kings III",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1158310/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 578,
-    "sentiment_positive": 80,
-    "tags": [
-      "Management",
       "Indie",
       "Singleplayer"
     ]
   },
   {
-    "app_id": 250900,
-    "name": "The Binding of Isaac: Rebirth",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250900/header.jpg",
+    "app_id": 2670630,
+    "name": "Supermarket Simulator",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2670630/header.jpg",
     "trend_score": 98,
-    "growth_pct": 530,
-    "sentiment_positive": 81,
-    "tags": [
-      "Precision Platformer",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 2375780,
-    "name": "Beam Eye Tracker",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2375780/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 130,
-    "sentiment_positive": 83,
-    "tags": [
-      "Auto Battler",
-      "Indie",
-      "Singleplayer"
-    ]
-  },
-  {
-    "app_id": 5195360,
-    "name": "BitWise",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5195360/header.jpg",
-    "trend_score": 98,
-    "growth_pct": 225,
+    "growth_pct": 38,
     "sentiment_positive": 93,
     "tags": [
-      "Auto Battler",
+      "Life Sim",
       "Indie",
       "Singleplayer"
     ]
   },
   {
-    "app_id": 214950,
-    "name": "Total War: ROME II - Emperor Edition",
-    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/214950/header.jpg",
+    "app_id": 3727090,
+    "name": "Horses of Hoofprint Bay",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3727090/header.jpg",
     "trend_score": 98,
-    "growth_pct": 54,
-    "sentiment_positive": 79,
+    "growth_pct": 550,
+    "sentiment_positive": 87,
     "tags": [
-      "Grand Strategy",
+      "Farming Sim",
+      "Indie",
+      "Singleplayer"
+    ]
+  },
+  {
+    "app_id": 2864560,
+    "name": "Rune Factory: Guardians of Azuma",
+    "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2864560/header.jpg",
+    "trend_score": 98,
+    "growth_pct": 294,
+    "sentiment_positive": 91,
+    "tags": [
+      "Farming Sim",
       "Indie",
       "Singleplayer"
     ]
