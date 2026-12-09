@@ -1,8 +1,7 @@
 name: PlayGenre - Scrape Market Trends
 
 on:
-  schedule:
-    - cron: '0 */12 * * *'   # Every 12 hours
+  # Schedule paused: the processor still generates synthetic metrics (see audit PG-01 to PG-06).
   workflow_dispatch:          # Manual trigger
 
 permissions:
