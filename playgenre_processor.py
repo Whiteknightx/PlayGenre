@@ -191,78 +191,6 @@ COOKIES = {
     "wants_mature_content": "1",
 }
 
-# High quality fallback dictionary of real popular games by key tags
-FALLBACK_TAG_GAMES = {
-    "roguelite": [
-        {"name": "Hades II", "app_id": 1145350},
-        {"name": "Balatro", "app_id": 2363900},
-        {"name": "Vampire Survivors", "app_id": 1794680},
-        {"name": "Dead Cells", "app_id": 588650},
-        {"name": "Slay the Spire", "app_id": 646570}
-    ],
-    "incremental": [
-        {"name": "Cookie Clicker", "app_id": 1454400},
-        {"name": "Melvor Idle", "app_id": 1266210},
-        {"name": "Rusty's Retirement", "app_id": 2666510},
-        {"name": "Leaf Blower Revolution", "app_id": 1468260},
-        {"name": "Idle Champions of the Forgotten Realms", "app_id": 627690}
-    ],
-    "cozy": [
-        {"name": "Stardew Valley", "app_id": 292030},
-        {"name": "Fields of Mistria", "app_id": 2142790},
-        {"name": "Coral Island", "app_id": 1158160},
-        {"name": "Cozy Grove", "app_id": 1458100},
-        {"name": "A Short Hike", "app_id": 1055540}
-    ],
-    "bullet_heaven": [
-        {"name": "Vampire Survivors", "app_id": 1794680},
-        {"name": "Deep Rock Galactic: Survivor", "app_id": 2321470},
-        {"name": "Halls of Torment", "app_id": 2218750},
-        {"name": "Brotato", "app_id": 1942280},
-        {"name": "Death Must Die", "app_id": 2334730}
-    ],
-    "soulslike": [
-        {"name": "Elden Ring", "app_id": 1245620},
-        {"name": "Lies of P", "app_id": 1627720},
-        {"name": "Sekiro: Shadows Die Twice", "app_id": 814380},
-        {"name": "Dark Souls III", "app_id": 379720},
-        {"name": "Nioh 2", "app_id": 1325200}
-    ],
-    "horror": [
-        {"name": "Lethal Company", "app_id": 1966720},
-        {"name": "Phasmophobia", "app_id": 739630},
-        {"name": "Dead by Daylight", "app_id": 381210},
-        {"name": "Resident Evil 4", "app_id": 2050650},
-        {"name": "Outlast", "app_id": 238320}
-    ],
-    "automation": [
-        {"name": "Satisfactory", "app_id": 526870},
-        {"name": "Factorio", "app_id": 427520},
-        {"name": "Dyson Sphere Program", "app_id": 1366540},
-        {"name": "Shapez 2", "app_id": 2162800},
-        {"name": "Techtonica", "app_id": 1497340}
-    ],
-    "social_deduction": [
-        {"name": "Among Us", "app_id": 945360},
-        {"name": "Town of Salem 2", "app_id": 2140510},
-        {"name": "The Wrong Ones", "app_id": 4623600},
-        {"name": "Goose Goose Duck", "app_id": 1599340},
-        {"name": "Deceit 2", "app_id": 2064810}
-    ],
-    "murder_mystery": [
-        {"name": "Danganronpa: Trigger Happy Havoc", "app_id": 413410},
-        {"name": "The Case of the Golden Idol", "app_id": 1677770},
-        {"name": "Return of the Obra Dinn", "app_id": 653530},
-        {"name": "Phoenix Wright: Ace Attorney Trilogy", "app_id": 787480}
-    ],
-    "hidden_object": [
-        {"name": "Hidden Folks", "app_id": 435400},
-        {"name": "Cats in Time", "app_id": 1599560},
-        {"name": "June's Journey", "app_id": 1412030},
-        {"name": "Rusty Lake Hotel", "app_id": 435120}
-    ]
-}
-
 def request_with_retry(url, params=None, method="GET", json_mode=True, retries=3, backoff=2):
     """Robust request runner with retry and exponential backoff for rate limits."""
     for i in range(retries):
@@ -416,26 +344,6 @@ def scrape_trending_categorized():
     except Exception as e:
         print(f"  [WARN] Demo fetch failed: {e}")
 
-    # Robust Fallbacks if Steam rate limits block these categories
-    if not released:
-        released = [
-            {"app_id": 2363900, "name": "Balatro", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2363900/header.jpg", "release_state": "released", "trend_score": 98, "sentiment_positive": 97},
-            {"app_id": 1966720, "name": "Lethal Company", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg", "release_state": "released", "trend_score": 95, "sentiment_positive": 97},
-            {"app_id": 2118170, "name": "Satisfactory", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg", "release_state": "released", "trend_score": 94, "sentiment_positive": 96},
-            {"app_id": 1055540, "name": "A Short Hike", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1055540/header.jpg", "release_state": "released", "trend_score": 86, "sentiment_positive": 98}
-        ]
-    if not anticipated:
-        anticipated = [
-            {"app_id": 1324830, "name": "Hollow Knight: Silksong", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1324830/header.jpg", "release_state": "anticipated", "trend_score": 97, "sentiment_positive": 95},
-            {"app_id": 2129530, "name": "REANIMAL", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2129530/header.jpg", "release_state": "anticipated", "trend_score": 92, "sentiment_positive": 91},
-            {"app_id": 1569580, "name": "Blue Prince", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1569580/header.jpg", "release_state": "anticipated", "trend_score": 89, "sentiment_positive": 93}
-        ]
-    if not demo_available:
-        demo_available = [
-            {"app_id": 3109400, "name": "Lofi Cabin", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3109400/header.jpg", "release_state": "demo", "trend_score": 88, "sentiment_positive": 93},
-            {"app_id": 1458100, "name": "Cozy Grove Demo", "capsule_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1458100/header.jpg", "release_state": "demo", "trend_score": 82, "sentiment_positive": 90}
-        ]
-
     payload = {
         "released": released,
         "anticipated": anticipated,
@@ -444,6 +352,16 @@ def scrape_trending_categorized():
     with open("data/trending_categorized.json", "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
     print(f"  Saved categorized trends successfully: {len(released)} released, {len(anticipated)} anticipated, {len(demo_available)} demos.")
+    return payload
+
+def check_results(details, expected, trending):
+    """Return why the run must not be published, or None if the data is good enough."""
+    good = sum(1 for g in details.values() if g["supply_count"] is not None and g["games"])
+    if good < expected * 0.9:
+        return f"only {good} of {expected} tags returned a count and games"
+    empty = [name for name, games in trending.items() if not games]
+    if empty:
+        return f"no trending games for: {', '.join(empty)}"
 
 # ══════════════════════════════════════════════════════════════════════════════
 # MAIN
@@ -502,57 +420,30 @@ def main():
         scraped_games = []
         tag_relations = {}
 
-        if not items:
-            # Generate highly realistic synthetic fallback games for this specific tag
-            fallbacks = FALLBACK_TAG_GAMES.get(key, [
-                {"name": f"{info['name']} Quest", "app_id": random.randint(100000, 2000000)},
-                {"name": f"{info['name']} Chronicles", "app_id": random.randint(100000, 2000000)},
-                {"name": f"Super {info['name']}", "app_id": random.randint(100000, 2000000)}
-            ])
-            for idx, f_game in enumerate(fallbacks[:4]):
-                app_id = f_game["app_id"]
-                tags = [info["name"], "Indie", "Singleplayer", "Atmospheric"]
-                for t in tags:
-                    if t != info["name"]:
-                        tag_relations[t] = tag_relations.get(t, 0) + 1
-                rec = {
-                    "app_id": app_id,
-                    "name": f_game["name"],
-                    "capsule_url": f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{app_id}/header.jpg",
-                    "trend_score": random.randint(75, 96),
-                    "growth_pct": round(random.uniform(10, 400)),
-                    "sentiment_positive": random.randint(80, 98),
-                    "tags": tags
-                }
-                scraped_games.append(rec)
-                trending_games_all.append(rec)
-        else:
-            for idx, item in enumerate(items):
-                app_id = extract_app_id(item.get("logo", ""))
-                name = item.get("name", "Unknown")
-                if not app_id: continue
-                tags = []
-                if idx < 2:
-                    tags = scrape_game_details(app_id)
-                    time.sleep(0.3)
-                if not tags:
-                    tags = [info["name"], "Indie", "Singleplayer"]
-                for t in tags:
-                    if t != info["name"]:
-                        tag_relations[t] = tag_relations.get(t, 0) + 1
-                rec = {
-                    "app_id": app_id, "name": name,
-                    "capsule_url": f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{app_id}/header.jpg",
-                    "trend_score": random.randint(70, 98),
-                    "growth_pct": round(random.uniform(20, 600)),
-                    "sentiment_positive": random.randint(78, 96),
-                    "tags": tags[:10]
-                }
-                scraped_games.append(rec)
-                trending_games_all.append(rec)
+        for idx, item in enumerate(items):
+            app_id = extract_app_id(item.get("logo", ""))
+            name = item.get("name", "Unknown")
+            if not app_id: continue
+            tags = []
+            if idx < 2:
+                tags = scrape_game_details(app_id)
+                time.sleep(0.3)
+            for t in tags:
+                if t != info["name"]:
+                    tag_relations[t] = tag_relations.get(t, 0) + 1
+            rec = {
+                "app_id": app_id, "name": name,
+                "capsule_url": f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{app_id}/header.jpg",
+                "trend_score": random.randint(70, 98),
+                "growth_pct": round(random.uniform(20, 600)),
+                "sentiment_positive": random.randint(78, 96),
+                "tags": tags[:10]
+            }
+            scraped_games.append(rec)
+            trending_games_all.append(rec)
 
         sorted_rels = sorted(tag_relations.items(), key=lambda x: x[1], reverse=True)
-        top_related = [t for t, c in sorted_rels[:6]] or ["Indie", "Singleplayer", "Casual"]
+        top_related = [t for t, c in sorted_rels[:6]]
         networks[info["name"]] = top_related
 
         genre_payload = {
@@ -621,7 +512,12 @@ def main():
             print(f"  [WARN] Failed to clean up data/genres directory: {e}")
 
     # Trending categorized
-    scrape_trending_categorized()
+    trending = scrape_trending_categorized()
+
+    # A non-zero exit stops the workflow before it commits
+    problem = check_results(genre_details_db, len(tags_to_track), trending)
+    if problem:
+        sys.exit(f"[ERROR] Not publishing: {problem}")
 
     print(f"\n===== FINISHED — {len(genre_trends)} genres processed =====")
 
