@@ -18,144 +18,168 @@ if hasattr(sys.stdout, "reconfigure"):
 # ══════════════════════════════════════════════════════════════════════════════
 TAGS_TO_TRACK = {
     # ── CORE GENRES ──
-    "action": {"name": "Action", "tag_id": 19, "category": "Genre"},
-    "adventure": {"name": "Adventure", "tag_id": 21, "category": "Genre"},
-    "rpg": {"name": "RPG", "tag_id": 122, "category": "Genre"},
-    "strategy": {"name": "Strategy", "tag_id": 9, "category": "Genre"},
-    "simulation": {"name": "Simulation", "tag_id": 599, "category": "Genre"},
-    "puzzle": {"name": "Puzzle", "tag_id": 1664, "category": "Genre"},
-    "platformer": {"name": "Platformer", "tag_id": 1625, "category": "Genre"},
-    "racing": {"name": "Racing", "tag_id": 699, "category": "Genre"},
-    "sports": {"name": "Sports", "tag_id": 701, "category": "Genre"},
-    "fighting": {"name": "Fighting", "tag_id": 1743, "category": "Genre"},
-    "shooter": {"name": "Shooter", "tag_id": 1774, "category": "Genre"},
-    "horror": {"name": "Horror", "tag_id": 1667, "category": "Genre"},
-    "survival": {"name": "Survival", "tag_id": 1662, "category": "Genre"},
-    "sandbox": {"name": "Sandbox", "tag_id": 3810, "category": "Genre"},
-    "visual_novel": {"name": "Visual Novel", "tag_id": 3799, "category": "Genre"},
-    "point_and_click": {"name": "Point & Click", "tag_id": 1698, "category": "Genre"},
-    "casual": {"name": "Casual", "tag_id": 597, "category": "Genre"},
-    "indie": {"name": "Indie", "tag_id": 492, "category": "Genre"},
-    "mmo": {"name": "Massively Multiplayer", "tag_id": 128, "category": "Genre"},
+    "action": {"name": "Action", "category": "Genre"},
+    "adventure": {"name": "Adventure", "category": "Genre"},
+    "rpg": {"name": "RPG", "category": "Genre"},
+    "strategy": {"name": "Strategy", "category": "Genre"},
+    "simulation": {"name": "Simulation", "category": "Genre"},
+    "puzzle": {"name": "Puzzle", "category": "Genre"},
+    "platformer": {"name": "Platformer", "category": "Genre"},
+    "racing": {"name": "Racing", "category": "Genre"},
+    "sports": {"name": "Sports", "category": "Genre"},
+    "fighting": {"name": "Fighting", "category": "Genre"},
+    "shooter": {"name": "Shooter", "category": "Genre"},
+    "horror": {"name": "Horror", "category": "Genre"},
+    "survival": {"name": "Survival", "category": "Genre"},
+    "sandbox": {"name": "Sandbox", "category": "Genre"},
+    "visual_novel": {"name": "Visual Novel", "category": "Genre"},
+    "point_and_click": {"name": "Point & Click", "category": "Genre"},
+    "casual": {"name": "Casual", "category": "Genre"},
+    "indie": {"name": "Indie", "category": "Genre"},
+    "mmo": {"name": "Massively Multiplayer", "category": "Genre"},
     # ── SUBGENRES ──
-    "roguelite": {"name": "Roguelite", "tag_id": 3959, "category": "Subgenre"},
-    "roguelike": {"name": "Roguelike", "tag_id": 1716, "category": "Subgenre"},
-    "metroidvania": {"name": "Metroidvania", "tag_id": 9551, "category": "Subgenre"},
-    "soulslike": {"name": "Soulslike", "tag_id": 4667, "category": "Subgenre"},
-    "bullet_heaven": {"name": "Bullet Heaven", "tag_id": 913727, "category": "Subgenre"},
-    "bullet_hell": {"name": "Bullet Hell", "tag_id": 4885, "category": "Subgenre"},
-    "walking_simulator": {"name": "Walking Simulator", "tag_id": 5900, "category": "Subgenre"},
-    "immersive_sim": {"name": "Immersive Sim", "tag_id": 9271, "category": "Subgenre"},
-    "colony_sim": {"name": "Colony Sim", "tag_id": 1710, "category": "Subgenre"},
-    "city_builder": {"name": "City Builder", "tag_id": 14139, "category": "Subgenre"},
-    "tower_defense": {"name": "Tower Defense", "tag_id": 1702, "category": "Subgenre"},
-    "hack_and_slash": {"name": "Hack and Slash", "tag_id": 1646, "category": "Subgenre"},
-    "turn_based_strategy": {"name": "Turn-Based Strategy", "tag_id": 1741, "category": "Subgenre"},
-    "real_time_strategy": {"name": "Real-Time Strategy", "tag_id": 1676, "category": "Subgenre"},
-    "turn_based_rpg": {"name": "Turn-Based RPG", "tag_id": 4026, "category": "Subgenre"},
-    "action_rpg": {"name": "Action RPG", "tag_id": 4231, "category": "Subgenre"},
-    "tactical_rpg": {"name": "Tactical RPG", "tag_id": 1723, "category": "Subgenre"},
-    "jrpg": {"name": "JRPG", "tag_id": 4434, "category": "Subgenre"},
-    "crpg": {"name": "CRPG", "tag_id": 4474, "category": "Subgenre"},
-    "fps": {"name": "FPS", "tag_id": 1663, "category": "Subgenre"},
-    "third_person_shooter": {"name": "Third-Person Shooter", "tag_id": 1697, "category": "Subgenre"},
-    "top_down_shooter": {"name": "Top-Down Shooter", "tag_id": 4791, "category": "Subgenre"},
-    "twin_stick_shooter": {"name": "Twin Stick Shooter", "tag_id": 4758, "category": "Subgenre"},
-    "boomer_shooter": {"name": "Boomer Shooter", "tag_id": 1023537, "category": "Subgenre"},
-    "battle_royale": {"name": "Battle Royale", "tag_id": 176981, "category": "Subgenre"},
-    "survival_horror": {"name": "Survival Horror", "tag_id": 1721, "category": "Subgenre"},
-    "psychological_horror": {"name": "Psychological Horror", "tag_id": 1756, "category": "Subgenre"},
-    "open_world_survival_craft": {"name": "Open World Survival Craft", "tag_id": 59139, "category": "Subgenre"},
-    "life_sim": {"name": "Life Sim", "tag_id": 10235, "category": "Subgenre"},
-    "farming_sim": {"name": "Farming Sim", "tag_id": 87918, "category": "Subgenre"},
-    "dating_sim": {"name": "Dating Sim", "tag_id": 9296, "category": "Subgenre"},
-    "management": {"name": "Management", "tag_id": 12472, "category": "Subgenre"},
-    "tycoon": {"name": "Tycoon", "tag_id": 7432, "category": "Subgenre"},
-    "precision_platformer": {"name": "Precision Platformer", "tag_id": 4026, "category": "Subgenre"},
-    "3d_platformer": {"name": "3D Platformer", "tag_id": 5379, "category": "Subgenre"},
-    "puzzle_platformer": {"name": "Puzzle Platformer", "tag_id": 1100, "category": "Subgenre"},
-    "dungeon_crawler": {"name": "Dungeon Crawler", "tag_id": 1711, "category": "Subgenre"},
-    "card_game": {"name": "Card Game", "tag_id": 1666, "category": "Subgenre"},
-    "auto_battler": {"name": "Auto Battler", "tag_id": 603297, "category": "Subgenre"},
-    "grand_strategy": {"name": "Grand Strategy", "tag_id": 4364, "category": "Subgenre"},
-    "4x": {"name": "4X", "tag_id": 1670, "category": "Subgenre"},
-    "text_based": {"name": "Text-Based", "tag_id": 31579, "category": "Subgenre"},
-    "interactive_fiction": {"name": "Interactive Fiction", "tag_id": 11014, "category": "Subgenre"},
-    "social_deduction": {"name": "Social Deduction", "tag_id": 1716, "category": "Subgenre"},
+    "roguelite": {"name": "Roguelite", "category": "Subgenre"},
+    "roguelike": {"name": "Roguelike", "category": "Subgenre"},
+    "metroidvania": {"name": "Metroidvania", "category": "Subgenre"},
+    "soulslike": {"name": "Soulslike", "category": "Subgenre"},
+    "bullet_heaven": {"name": "Bullet Heaven", "category": "Subgenre"},
+    "bullet_hell": {"name": "Bullet Hell", "category": "Subgenre"},
+    "walking_simulator": {"name": "Walking Simulator", "category": "Subgenre"},
+    "immersive_sim": {"name": "Immersive Sim", "category": "Subgenre"},
+    "colony_sim": {"name": "Colony Sim", "category": "Subgenre"},
+    "city_builder": {"name": "City Builder", "category": "Subgenre"},
+    "tower_defense": {"name": "Tower Defense", "category": "Subgenre"},
+    "hack_and_slash": {"name": "Hack and Slash", "category": "Subgenre"},
+    "turn_based_strategy": {"name": "Turn-Based Strategy", "category": "Subgenre"},
+    "real_time_strategy": {"name": "Real-Time Strategy", "category": "Subgenre"},
+    "turn_based_rpg": {"name": "Turn-Based RPG", "category": "Subgenre"},
+    "action_rpg": {"name": "Action RPG", "category": "Subgenre"},
+    "tactical_rpg": {"name": "Tactical RPG", "category": "Subgenre"},
+    "jrpg": {"name": "JRPG", "category": "Subgenre"},
+    "crpg": {"name": "CRPG", "category": "Subgenre"},
+    "fps": {"name": "FPS", "category": "Subgenre"},
+    "third_person_shooter": {"name": "Third-Person Shooter", "category": "Subgenre"},
+    "top_down_shooter": {"name": "Top-Down Shooter", "category": "Subgenre"},
+    "twin_stick_shooter": {"name": "Twin Stick Shooter", "category": "Subgenre"},
+    "boomer_shooter": {"name": "Boomer Shooter", "category": "Subgenre"},
+    "battle_royale": {"name": "Battle Royale", "category": "Subgenre"},
+    "survival_horror": {"name": "Survival Horror", "category": "Subgenre"},
+    "psychological_horror": {"name": "Psychological Horror", "category": "Subgenre"},
+    "open_world_survival_craft": {"name": "Open World Survival Craft", "category": "Subgenre"},
+    "life_sim": {"name": "Life Sim", "category": "Subgenre"},
+    "farming_sim": {"name": "Farming Sim", "category": "Subgenre"},
+    "dating_sim": {"name": "Dating Sim", "category": "Subgenre"},
+    "management": {"name": "Management", "category": "Subgenre"},
+    "tycoon": {"name": "Tycoon", "category": "Subgenre"},
+    "precision_platformer": {"name": "Precision Platformer", "category": "Subgenre"},
+    "3d_platformer": {"name": "3D Platformer", "category": "Subgenre"},
+    "puzzle_platformer": {"name": "Puzzle Platformer", "category": "Subgenre"},
+    "dungeon_crawler": {"name": "Dungeon Crawler", "category": "Subgenre"},
+    "card_game": {"name": "Card Game", "category": "Subgenre"},
+    "auto_battler": {"name": "Auto Battler", "category": "Subgenre"},
+    "grand_strategy": {"name": "Grand Strategy", "category": "Subgenre"},
+    "4x": {"name": "4X", "category": "Subgenre"},
+    "text_based": {"name": "Text-Based", "category": "Subgenre"},
+    "interactive_fiction": {"name": "Interactive Fiction", "category": "Subgenre"},
+    "social_deduction": {"name": "Social Deduction", "category": "Subgenre"},
     # ── MECHANICS ──
-    "deckbuilder": {"name": "Deckbuilder", "tag_id": 322123, "category": "Mechanic"},
-    "automation": {"name": "Automation", "tag_id": 379975, "category": "Mechanic"},
-    "base_building": {"name": "Base Building", "tag_id": 7432, "category": "Mechanic"},
-    "crafting": {"name": "Crafting", "tag_id": 1702, "category": "Mechanic"},
-    "stealth": {"name": "Stealth", "tag_id": 1708, "category": "Mechanic"},
-    "parkour": {"name": "Parkour", "tag_id": 12190, "category": "Mechanic"},
-    "physics": {"name": "Physics", "tag_id": 5914, "category": "Mechanic"},
-    "procedural_generation": {"name": "Procedural Generation", "tag_id": 5125, "category": "Mechanic"},
-    "resource_management": {"name": "Resource Management", "tag_id": 8945, "category": "Mechanic"},
-    "character_customization": {"name": "Character Customization", "tag_id": 4747, "category": "Mechanic"},
-    "choices_matter": {"name": "Choices Matter", "tag_id": 29482, "category": "Mechanic"},
-    "level_editor": {"name": "Level Editor", "tag_id": 5765, "category": "Mechanic"},
-    "modding": {"name": "Moddable", "tag_id": 5201, "category": "Mechanic"},
-    "incremental": {"name": "Incremental", "tag_id": 308492, "category": "Mechanic"},
-    "idle": {"name": "Idle", "tag_id": 615955, "category": "Mechanic"},
-    "building": {"name": "Building", "tag_id": 1993, "category": "Mechanic"},
-    "destruction": {"name": "Destruction", "tag_id": 9541, "category": "Mechanic"},
-    "trading": {"name": "Trading", "tag_id": 4598, "category": "Mechanic"},
-    "investigation": {"name": "Investigation", "tag_id": 8369, "category": "Mechanic"},
-    "hidden_object": {"name": "Hidden Object", "tag_id": 1732, "category": "Mechanic"},
+    "deckbuilder": {"name": "Deckbuilder", "category": "Mechanic"},
+    "automation": {"name": "Automation", "category": "Mechanic"},
+    "base_building": {"name": "Base Building", "category": "Mechanic"},
+    "crafting": {"name": "Crafting", "category": "Mechanic"},
+    "stealth": {"name": "Stealth", "category": "Mechanic"},
+    "parkour": {"name": "Parkour", "category": "Mechanic"},
+    "physics": {"name": "Physics", "category": "Mechanic"},
+    "procedural_generation": {"name": "Procedural Generation", "category": "Mechanic"},
+    "resource_management": {"name": "Resource Management", "category": "Mechanic"},
+    "character_customization": {"name": "Character Customization", "category": "Mechanic"},
+    "choices_matter": {"name": "Choices Matter", "category": "Mechanic"},
+    "level_editor": {"name": "Level Editor", "category": "Mechanic"},
+    "modding": {"name": "Moddable", "category": "Mechanic"},
+    "incremental": {"name": "Incremental", "category": "Mechanic"},
+    "idle": {"name": "Idle", "category": "Mechanic"},
+    "building": {"name": "Building", "category": "Mechanic"},
+    "destruction": {"name": "Destruction", "category": "Mechanic"},
+    "trading": {"name": "Trading", "category": "Mechanic"},
+    "investigation": {"name": "Investigation", "category": "Mechanic"},
+    "hidden_object": {"name": "Hidden Object", "category": "Mechanic"},
     # ── THEMES ──
-    "cozy": {"name": "Cozy", "tag_id": 25089, "category": "Theme"},
-    "dark": {"name": "Dark", "tag_id": 1719, "category": "Theme"},
-    "dark_fantasy": {"name": "Dark Fantasy", "tag_id": 4604, "category": "Theme"},
-    "sci_fi": {"name": "Sci-fi", "tag_id": 3942, "category": "Theme"},
-    "cyberpunk": {"name": "Cyberpunk", "tag_id": 4115, "category": "Theme"},
-    "post_apocalyptic": {"name": "Post-apocalyptic", "tag_id": 7432, "category": "Theme"},
-    "steampunk": {"name": "Steampunk", "tag_id": 1684, "category": "Theme"},
-    "medieval": {"name": "Medieval", "tag_id": 4172, "category": "Theme"},
-    "historical": {"name": "Historical", "tag_id": 3987, "category": "Theme"},
-    "fantasy": {"name": "Fantasy", "tag_id": 1684, "category": "Theme"},
-    "space": {"name": "Space", "tag_id": 1755, "category": "Theme"},
-    "mystery": {"name": "Mystery", "tag_id": 1752, "category": "Theme"},
-    "detective": {"name": "Detective", "tag_id": 5613, "category": "Theme"},
-    "murder_mystery": {"name": "Murder Mystery", "tag_id": 5716, "category": "Theme"},
-    "zombies": {"name": "Zombies", "tag_id": 1662, "category": "Theme"},
-    "pirates": {"name": "Pirates", "tag_id": 1684, "category": "Theme"},
-    "anime": {"name": "Anime", "tag_id": 4085, "category": "Theme"},
-    "pixel_art": {"name": "Pixel Art", "tag_id": 3964, "category": "Theme"},
-    "retro": {"name": "Retro", "tag_id": 4004, "category": "Theme"},
-    "minimalist": {"name": "Minimalist", "tag_id": 4777, "category": "Theme"},
-    "cute": {"name": "Cute", "tag_id": 4726, "category": "Theme"},
-    "wholesome": {"name": "Wholesome", "tag_id": 552282, "category": "Theme"},
-    "creature_collector": {"name": "Creature Collector", "tag_id": 6915, "category": "Theme"},
-    "lovecraftian": {"name": "Lovecraftian", "tag_id": 6650, "category": "Theme"},
-    "military": {"name": "Military", "tag_id": 4136, "category": "Theme"},
-    "western": {"name": "Western", "tag_id": 1774, "category": "Theme"},
-    "underwater": {"name": "Underwater", "tag_id": 9564, "category": "Theme"},
-    "dinosaurs": {"name": "Dinosaurs", "tag_id": 9271, "category": "Theme"},
-    "robots": {"name": "Robots", "tag_id": 5367, "category": "Theme"},
-    "magic": {"name": "Magic", "tag_id": 4136, "category": "Theme"},
+    "cozy": {"name": "Cozy", "category": "Theme"},
+    "dark": {"name": "Dark", "category": "Theme"},
+    "dark_fantasy": {"name": "Dark Fantasy", "category": "Theme"},
+    "sci_fi": {"name": "Sci-fi", "category": "Theme"},
+    "cyberpunk": {"name": "Cyberpunk", "category": "Theme"},
+    "post_apocalyptic": {"name": "Post-apocalyptic", "category": "Theme"},
+    "steampunk": {"name": "Steampunk", "category": "Theme"},
+    "medieval": {"name": "Medieval", "category": "Theme"},
+    "historical": {"name": "Historical", "category": "Theme"},
+    "fantasy": {"name": "Fantasy", "category": "Theme"},
+    "space": {"name": "Space", "category": "Theme"},
+    "mystery": {"name": "Mystery", "category": "Theme"},
+    "detective": {"name": "Detective", "category": "Theme"},
+    "murder_mystery": {"name": "Murder Mystery", "category": "Theme"},
+    "zombies": {"name": "Zombies", "category": "Theme"},
+    "pirates": {"name": "Pirates", "category": "Theme"},
+    "anime": {"name": "Anime", "category": "Theme"},
+    "pixel_art": {"name": "Pixel Art", "category": "Theme"},
+    "retro": {"name": "Retro", "category": "Theme"},
+    "minimalist": {"name": "Minimalist", "category": "Theme"},
+    "cute": {"name": "Cute", "category": "Theme"},
+    "wholesome": {"name": "Wholesome", "category": "Theme"},
+    "creature_collector": {"name": "Creature Collector", "category": "Theme"},
+    "lovecraftian": {"name": "Lovecraftian", "category": "Theme"},
+    "military": {"name": "Military", "category": "Theme"},
+    "western": {"name": "Western", "category": "Theme"},
+    "underwater": {"name": "Underwater", "category": "Theme"},
+    "dinosaurs": {"name": "Dinosaurs", "category": "Theme"},
+    "robots": {"name": "Robots", "category": "Theme"},
+    "magic": {"name": "Magic", "category": "Theme"},
     # ── PLAYER MODE ──
-    "singleplayer": {"name": "Singleplayer", "tag_id": 4182, "category": "Player Mode"},
-    "multiplayer": {"name": "Multiplayer", "tag_id": 3859, "category": "Player Mode"},
-    "co_op": {"name": "Co-op", "tag_id": 1685, "category": "Player Mode"},
-    "online_co_op": {"name": "Online Co-Op", "tag_id": 3841, "category": "Player Mode"},
-    "local_co_op": {"name": "Local Co-Op", "tag_id": 3841, "category": "Player Mode"},
-    "pvp": {"name": "PvP", "tag_id": 1775, "category": "Player Mode"},
-    "split_screen": {"name": "Split Screen", "tag_id": 4840, "category": "Player Mode"},
+    "singleplayer": {"name": "Singleplayer", "category": "Player Mode"},
+    "multiplayer": {"name": "Multiplayer", "category": "Player Mode"},
+    "co_op": {"name": "Co-op", "category": "Player Mode"},
+    "online_co_op": {"name": "Online Co-Op", "category": "Player Mode"},
+    "local_co_op": {"name": "Local Co-Op", "category": "Player Mode"},
+    "pvp": {"name": "PvP", "category": "Player Mode"},
+    "split_screen": {"name": "Split Screen", "category": "Player Mode"},
     # ── PRESENTATION ──
-    "story_rich": {"name": "Story Rich", "tag_id": 1741, "category": "Presentation"},
-    "atmospheric": {"name": "Atmospheric", "tag_id": 4166, "category": "Presentation"},
-    "cinematic": {"name": "Cinematic", "tag_id": 4145, "category": "Presentation"},
-    "emotional": {"name": "Emotional", "tag_id": 5984, "category": "Presentation"},
-    "open_world": {"name": "Open World", "tag_id": 1695, "category": "Presentation"},
-    "linear": {"name": "Linear", "tag_id": 7250, "category": "Presentation"},
-    "vr": {"name": "VR", "tag_id": 21978, "category": "Presentation"},
-    "2d": {"name": "2D", "tag_id": 3871, "category": "Presentation"},
-    "3d": {"name": "3D", "tag_id": 4191, "category": "Presentation"},
-    "isometric": {"name": "Isometric", "tag_id": 5851, "category": "Presentation"},
-    "first_person": {"name": "First-Person", "tag_id": 3839, "category": "Presentation"},
-    "third_person": {"name": "Third Person", "tag_id": 1697, "category": "Presentation"},
+    "story_rich": {"name": "Story Rich", "category": "Presentation"},
+    "atmospheric": {"name": "Atmospheric", "category": "Presentation"},
+    "cinematic": {"name": "Cinematic", "category": "Presentation"},
+    "emotional": {"name": "Emotional", "category": "Presentation"},
+    "open_world": {"name": "Open World", "category": "Presentation"},
+    "linear": {"name": "Linear", "category": "Presentation"},
+    "vr": {"name": "VR", "category": "Presentation"},
+    "2d": {"name": "2D", "category": "Presentation"},
+    "3d": {"name": "3D", "category": "Presentation"},
+    "isometric": {"name": "Isometric", "category": "Presentation"},
+    "first_person": {"name": "First-Person", "category": "Presentation"},
+    "third_person": {"name": "Third Person", "category": "Presentation"},
 }
+
+# Our display name -> Steam's name for the same tag
+STEAM_TAG_NAMES = {
+    "Real-Time Strategy": "RTS",
+    "Deckbuilder": "Deckbuilding",
+    "Idle": "Idler",
+    "Pixel Art": "Pixel Graphics",
+}
+TAG_LIST_URL = "https://store.steampowered.com/tagdata/populartags/english"
+
+def resolve_tag_ids(tracked, official):
+    """Take each tag's ID from Steam's own list, by name. Unknown names are dropped."""
+    def key(name):
+        return re.sub(r"[^a-z0-9]", "", name.lower().replace("&", "and"))
+
+    ids = {key(t["name"]): t["tagid"] for t in official}
+    resolved = {}
+    for slug, info in tracked.items():
+        tag_id = ids.get(key(STEAM_TAG_NAMES.get(info["name"], info["name"])))
+        if tag_id:
+            resolved[slug] = {**info, "tag_id": tag_id}
+        else:
+            print(f"  [WARN] Steam has no tag called '{info['name']}'; skipping it.")
+    return resolved
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
@@ -284,18 +308,14 @@ def get_steam_games_for_tag(tag_id, count=5):
         return []
 
 def get_steam_total_games_for_tag(tag_id):
-    url_search = f"https://store.steampowered.com/search/?tags={tag_id}"
+    """Number of Steam search results for a tag, or None if Steam doesn't say."""
+    url = "https://store.steampowered.com/search/results/"
     try:
-        html = request_with_retry(url_search, method="GET", json_mode=False)
-        soup = BeautifulSoup(html, 'html.parser')
-        el = soup.find('div', class_='search_results_count')
-        if el:
-            match = re.search(r'([\d,]+)\s+results', el.get_text())
-            if match:
-                return int(match.group(1).replace(',', ''))
-    except Exception:
-        pass
-    return random.randint(200, 5000)
+        res = request_with_retry(url, params={"tags": tag_id, "infinite": 1, "count": 1})
+        return int(res["total_count"])
+    except Exception as e:
+        print(f"  [WARN] No game count for tag {tag_id}: {e}")
+        return None
 
 def scrape_game_details(app_id):
     url = f"https://store.steampowered.com/app/{app_id}/"
@@ -430,7 +450,8 @@ def scrape_trending_categorized():
 # ══════════════════════════════════════════════════════════════════════════════
 
 def main():
-    print(f"===== PLAYATLAS DATA ENGINE v2 — {len(TAGS_TO_TRACK)} TAGS =====")
+    tags_to_track = resolve_tag_ids(TAGS_TO_TRACK, request_with_retry(TAG_LIST_URL))
+    print(f"===== PLAYATLAS DATA ENGINE v2 — {len(tags_to_track)} TAGS =====")
     
     # Initialize thread-safe database variables
     genre_details_db = {}
@@ -457,12 +478,15 @@ def main():
         x_vol = int(base_volume * bias["x"])
         total_demand = reddit_vol + youtube_vol + tiktok_vol + steam_vol + x_vol
 
-        supply_ratio = max(total_supply, 1)
-        opp_score = round(min(9.9, max(1.1, (total_demand / supply_ratio) * 15)), 1)
-        opportunity_class = "Medium"
-        if opp_score >= 8.0: opportunity_class = "Excellent"
-        elif opp_score >= 6.0: opportunity_class = "High"
-        elif opp_score <= 3.5: opportunity_class = "Low"
+        if total_supply is None:
+            opp_score, opportunity_class = None, "Unknown"
+        else:
+            supply_ratio = max(total_supply, 1)
+            opp_score = round(min(9.9, max(1.1, (total_demand / supply_ratio) * 15)), 1)
+            opportunity_class = "Medium"
+            if opp_score >= 8.0: opportunity_class = "Excellent"
+            elif opp_score >= 6.0: opportunity_class = "High"
+            elif opp_score <= 3.5: opportunity_class = "Low"
 
         growth_pct = round(random.uniform(-12.0, 55.0), 1)
         last_month_demand = int(total_demand / (1 + (growth_pct / 100))) if growth_pct > -100 else total_demand
@@ -555,13 +579,13 @@ def main():
         })
         market_grid.append({
             "genre_id": key, "genre_name": info["name"],
-            "supply": min(100, max(5, int((total_supply / 8000) * 100))),
+            "supply": None if total_supply is None else min(100, max(5, int((total_supply / 8000) * 100))),
             "demand": min(100, max(5, int((total_demand / 6000) * 100))),
             "opportunity_score": opp_score, "opportunity_class": opportunity_class
         })
 
     # Process tags in batches with concurrency
-    tag_items = list(TAGS_TO_TRACK.items())
+    tag_items = list(tags_to_track.items())
     batch_size = 6
     for batch_start in range(0, len(tag_items), batch_size):
         batch = tag_items[batch_start:batch_start + batch_size]
